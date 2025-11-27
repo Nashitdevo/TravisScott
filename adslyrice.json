@@ -20,14 +20,14 @@
       
       "AdInterval"         : 1,
       
-      "NativeAdRow"        : 0,
+      "NativeAdRow"        : 20,
 
       "AdPlacement": {
         
-        "AdMobBanner"         : "",
-        "AdMobInterstitial"   : "",
-        "AdMobNative"         : "",
-        "AdMobOpenAd"         : "",
+        "AdMobBanner"         : "ca-app-pub-9952124844617694/8363831868",
+        "AdMobInterstitial"   : "ca-app-pub-9952124844617694/6591601107",
+        "AdMobNative"         : "ca-app-pub-9952124844617694/8281185392",
+        "AdMobOpenAd"         : "ca-app-pub-9952124844617694/6678584211",
         
         "FacebookBanner"      : "",
         "FacebookInterstitial": "",
